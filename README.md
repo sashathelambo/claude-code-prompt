@@ -274,5 +274,12 @@ For maximum efficiency you need to perform and invoke all relevant tools and tas
 ```
 For maximum efficiency, whenever you need to perform multiple independent operations read before then write and, invoke all relevant tools and tasks && research simultaneously rather than sequentially.
 ```
+```
+Typography: Unified font sizes, hierarchy via weight/spacing, line height, avoiding orphans (implied by balanced layout).
+Layout/Spacing: Balanced, consistent, visually even, system (implied), margins/padding.
+Color/Contrast: Cohesive palette, high contrast (WCAG AA), avoiding vibrating/clashing hues, primary/secondary distinction, optional use of red for destructive actions.
+Specific Issues to Avoid (from "Bad" example): Multiple font sizes, tight line height, random spacing, unbalanced weight, low contrast, poor color choices.
+```
+
 
 
