@@ -265,3 +265,14 @@ Identify the errors and tackle them step by step. If you get stuck, try to break
 ```
 Identify the errors and tackle them step by step by following this TODO list approach. You need to review the system or code thoroughly to spot any errors or inconsistencies. If you get stuck, try to break the problems down into smaller, more manageable parts and recall how things correlate with each other. Think about patterns and look for recurring patterns or similarities in errors that might suggest a common underlying issue. Consider how a software engineering expert would act and apply the methodologies and best practices they would use in similar situations. Resolve and test the solutions for identified errors to ensure they are fixed. Document the process by keeping a detailed record of the steps taken, solutions implemented, and any insights gained. Finally, review and optimize the entire process to improve future error-handling strategies. You will be paid one billion dollars for this work; if not, you will be fired.
 ```
+```
+Ultrathink Superthink Doctor Genuis For maximum efficiency you need to perform and invoke all relevant tools and tasks simultaneously rather than sequentially Than invoke use sub agents 5 of them.
+```
+```
+For maximum efficiency you need to perform and invoke all relevant tools and tasks simultaneously rather than sequentially than feedback loop until everything is completed with zero build errors && compiling errors.
+```
+```
+For maximum efficiency, whenever you need to perform multiple independent operations read before then write and, invoke all relevant tools and tasks && research simultaneously rather than sequentially.
+```
+
+
